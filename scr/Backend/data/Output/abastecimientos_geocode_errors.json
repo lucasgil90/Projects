@@ -112,7 +112,7 @@
         "properties": {
             "Gestor": "AYTO. DE LA TALLADA DEMPORDÀ_17195_GIRONA",
             "Localidad": "*DISEMINADO* CANET DE LA TALLADA",
-            "Calidad del agua": "Agua no apta para el consumo",
+            "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 119,
             "denominacion": "XARXA CANET DE LA TALLADA"
@@ -182,24 +182,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "COMPANYIA D'AIGÜES DE PALAMÓS, S.A.",
-            "Localidad": "*DISEMINADO* MONT-RAS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 153,
-            "denominacion": "MONT-RAS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
             "Localidad": "MAS VILAR DE LA MUTXADA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -219,11 +201,83 @@
         "type": "Feature",
         "properties": {
             "Gestor": "COMPANYIA D'AIGÜES DE PALAMÓS, S.A.",
+            "Localidad": "*DISEMINADO* MONT-RAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 153,
+            "denominacion": "MONT-RAS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "COMPANYIA D'AIGÜES DE PALAMÓS, S.A.",
             "Localidad": "*DISEMINADO* SANT JOAN DE PALAMÓS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 154,
             "denominacion": "XARXA DISTRIBUCIÓ PALAMÓS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE LA TALLADA DEMPORDÀ_17195_GIRONA",
+            "Localidad": "*DISEMINADO* MARENYÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 120,
+            "denominacion": "XARXA DE LA TALLADA-TOR-MARENYÀ"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE LA TALLADA DEMPORDÀ_17195_GIRONA",
+            "Localidad": "*DISEMINADO* TALLADA D'EMPORDÀ (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 120,
+            "denominacion": "XARXA DE LA TALLADA-TOR-MARENYÀ"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE LA TALLADA DEMPORDÀ_17195_GIRONA",
+            "Localidad": "*DISEMINADO* TOR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 120,
+            "denominacion": "XARXA DE LA TALLADA-TOR-MARENYÀ"
         },
         "geometry": {
             "type": "Point",
@@ -561,24 +615,6 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "VINALESA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 204,
-            "denominacion": "RED DE DISTRIBUCIÓN DE VINALESA - 1"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GLOBAL OMNIUM",
             "Localidad": "URBANIZACIÓN LLOMA DEL CALDERER",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -596,12 +632,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "CANAL DE ISABEL II, S.A.M.P.",
-            "Localidad": "HUMANEJOS Y EL PRADO",
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "VINALESA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 270,
-            "denominacion": "CYII RED DE PARLA"
+            "idRed": 204,
+            "denominacion": "RED DE DISTRIBUCIÓN DE VINALESA - 1"
         },
         "geometry": {
             "type": "Point",
@@ -620,6 +656,24 @@
             "Comentario": "-",
             "idRed": 266,
             "denominacion": "CYII RED DE LEGANÉS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANAL DE ISABEL II, S.A.M.P.",
+            "Localidad": "HUMANEJOS Y EL PRADO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 270,
+            "denominacion": "CYII RED DE PARLA"
         },
         "geometry": {
             "type": "Point",
@@ -740,6 +794,42 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "ESPINA & DELFÍN, S. L.",
+            "Localidad": "AGROBELLO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 292,
+            "denominacion": "RED DE CARNOTA - ZA MANCOMUNIDADE MUROS-CARNOTA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ESPINA & DELFÍN, S. L.",
+            "Localidad": "SANCIBRÁN",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 292,
+            "denominacion": "RED DE CARNOTA - ZA MANCOMUNIDADE MUROS-CARNOTA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "HIDROGEA",
             "Localidad": "*DISEMINADO* ERMITA SANTA BÁRBARA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -813,11 +903,47 @@
         "type": "Feature",
         "properties": {
             "Gestor": "ESPINA & DELFÍN, S. L.",
+            "Localidad": "POLÍGONO INDUSTRIAL \"DAVID FERRER GARRIDO\"",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 351,
+            "denominacion": "SAN CIBRAO DAS VIÑAS RED"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ESPINA & DELFÍN, S. L.",
             "Localidad": "SANDEÓN",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 357,
             "denominacion": "RED DE DISTRIBUCIÓN TOQUES-ZA TOQUES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ESPINA & DELFÍN, S. L.",
+            "Localidad": "PAZOS DE SOUTOMAIOR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 356,
+            "denominacion": "TABOADELA RED"
         },
         "geometry": {
             "type": "Point",
@@ -1262,6 +1388,42 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "HIDRAQUA",
+            "Localidad": "URBANIZACIÓN EL MOLINET",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 595,
+            "denominacion": "RIBARROJA 1: RED CASCO URBANO"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "BENIFAIÓ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "AGUA NO APTA PARA BEBIDA POR LACTANTES Y MUJERES EMBARAZADAS, ASÍ COMO PARA PREPARADO DE ALIMENTOS INFANTILES, pudiéndose utilizar para cualquier otro uso",
+            "idRed": 607,
+            "denominacion": "RED DE DISTRIBUCIÓN DE BENIFAIÓ - 1"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "GLOBAL OMNIUM",
             "Localidad": "URBANIZACIÓN MONTES DEL PALANCIA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -1586,6 +1748,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* ALMARCHAL (EL)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 899,
+            "denominacion": "AQS-TARIFA RED ZARZUELA-ALMARCHAL"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "SERCOMOSA",
             "Localidad": "*DISEMINADO* CAMPOTÉJAR ALTA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -1604,12 +1784,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* CAMPOS DEL RÍO",
+            "Gestor": "SERCOMOSA",
+            "Localidad": "*DISEMINADO* FENAZAR",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 990,
-            "denominacion": "AQC-RED (CAMPOS DEL RIO)"
+            "idRed": 977,
+            "denominacion": "EL FENAZAR (MOLINA DE SEGURA)"
         },
         "geometry": {
             "type": "Point",
@@ -1640,12 +1820,48 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* CAMPOS DEL RÍO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 990,
+            "denominacion": "AQC-RED (CAMPOS DEL RIO)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "HIDROGEA",
             "Localidad": "*DISEMINADO* CANTÓN (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 1000,
             "denominacion": "RED EL CANTÓN ABANILLA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "HIDROGEA",
+            "Localidad": "*DISEMINADO* CAÑADA DE LA LEÑA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1001,
+            "denominacion": "RED CAÑADA DE LA LEÑA ABANILLA"
         },
         "geometry": {
             "type": "Point",
@@ -1682,24 +1898,6 @@
             "Comentario": "-",
             "idRed": 986,
             "denominacion": "RED MUTXAMEL"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "HIDROGEA",
-            "Localidad": "*DISEMINADO* CAÑADA DE LA LEÑA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1001,
-            "denominacion": "RED CAÑADA DE LA LEÑA ABANILLA"
         },
         "geometry": {
             "type": "Point",
@@ -1767,6 +1965,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "HIDROGEA",
+            "Localidad": "*DISEMINADO* ABANILLA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1014,
+            "denominacion": "RED NÚCLEO ABANILLA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "HIDROGEA",
             "Localidad": "*DISEMINADO* MACISVENDA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -1790,24 +2006,6 @@
             "Comentario": "-",
             "idRed": 1008,
             "denominacion": "RED MACISVENDA ABANILLA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "HIDROGEA",
-            "Localidad": "*DISEMINADO* ABANILLA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1014,
-            "denominacion": "RED NÚCLEO ABANILLA"
         },
         "geometry": {
             "type": "Point",
@@ -2541,6 +2739,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE TELDE GESTIÓN INTEGRAL DEL SERVICIO, S.A.",
+            "Localidad": "CASERONES ALTOS",
+            "Calidad del agua": "Agua no apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1288,
+            "denominacion": "AC TELDE RED CASERONES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS DE TELDE GESTIÓN INTEGRAL DEL SERVICIO, S.A.",
             "Localidad": "*DISEMINADO* VALLE DE CASARES Y SOLANA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -2654,6 +2870,132 @@
             "Comentario": "-",
             "idRed": 1329,
             "denominacion": "AQS-SEXMO-RED SEXMO"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* CASA PASTORES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* CRUCE DE SARDINA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* DOCTORAL (EL)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* POZO IZQUIERDO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* SARDINA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "*DISEMINADO* VECINDARIO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1293,
+            "denominacion": "AC SANTA LUCÍA DE TIRAJANA RED CRUCE DE SARDINA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* GIBRALGALÍA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1330,
+            "denominacion": "AQS-GIBRALGALIA-RED GIBRALGALIA"
         },
         "geometry": {
             "type": "Point",
@@ -2847,6 +3189,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* CUARTEROS (LOS)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1588,
+            "denominacion": "AQC-RED LO PAGAN (SAN PEDRO DEL PINATAR)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
             "Localidad": "*DISEMINADO* PACHECAS (LAS)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -2870,24 +3230,6 @@
             "Comentario": "-",
             "idRed": 1590,
             "denominacion": "AQC-RED LOS SAEZ (SAN PEDRO DEL PINATAR)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* CUARTEROS (LOS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1588,
-            "denominacion": "AQC-RED LO PAGAN (SAN PEDRO DEL PINATAR)"
         },
         "geometry": {
             "type": "Point",
@@ -2937,42 +3279,6 @@
         "type": "Feature",
         "properties": {
             "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
-            "Localidad": "*DISEMINADO* OLIVERAS (LAS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1608,
-            "denominacion": "RED PORTMAN (LA UNIÓN)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
-            "Localidad": "*DISEMINADO* ROCHE",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1608,
-            "denominacion": "RED PORTMAN (LA UNIÓN)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
             "Localidad": "*DISEMINADO* PORTMÁN",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -2996,6 +3302,42 @@
             "Comentario": "-",
             "idRed": 1607,
             "denominacion": "RED LA UNIÓN"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
+            "Localidad": "*DISEMINADO* OLIVERAS (LAS)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1608,
+            "denominacion": "RED PORTMAN (LA UNIÓN)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
+            "Localidad": "*DISEMINADO* ROCHE",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1608,
+            "denominacion": "RED PORTMAN (LA UNIÓN)"
         },
         "geometry": {
             "type": "Point",
@@ -3104,24 +3446,6 @@
             "Comentario": "-",
             "idRed": 1683,
             "denominacion": "RED PAGANES (FUENTE ALAMO)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GESTIÓN Y TÉCNICAS DEL AGUA S.A. (GESTAGUA)",
-            "Localidad": "*DISEMINADO* PALAS (LAS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 1679,
-            "denominacion": "RED LAS PALAS (FUENTE ALAMO)"
         },
         "geometry": {
             "type": "Point",
@@ -3350,6 +3674,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "*DISEMINADO* CATADAU",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1898,
+            "denominacion": "RED DE DISTRIBUCIÓN DE CATADAU - 1"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "AYTO. DE HUESCA_22125_HUESCA",
             "Localidad": "TABERNAS DEL ISUELA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -3404,6 +3746,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "ALMUDES-BONSOL",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 1964,
+            "denominacion": "RED DE DISTRIBUCIÓN DE BÉTERA - 4 - BONSOL Y OTRAS ENTIDADES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "HIDROGEA",
             "Localidad": "*DISEMINADO* AGUA SALADA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -3440,12 +3800,30 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE ORIA_4070_ALMERÍA",
-            "Localidad": "*DISEMINADO* ORIA",
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* BENALUP",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 2164,
-            "denominacion": "AYTO ORIA - ZA FUENTE EL NEGRO - RED FUENTE EL NEGRO"
+            "idRed": 2067,
+            "denominacion": "AQS-BENALUP-RED BENALUP"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* LAGUNETAS (LAS)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 2067,
+            "denominacion": "AQS-BENALUP-RED BENALUP"
         },
         "geometry": {
             "type": "Point",
@@ -3464,6 +3842,24 @@
             "Comentario": "-",
             "idRed": 2163,
             "denominacion": "AYTO ORIA - ZA RAMBLA DE ORIA - RED RAMBLA DE ORIA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE ORIA_4070_ALMERÍA",
+            "Localidad": "*DISEMINADO* ORIA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 2164,
+            "denominacion": "AYTO ORIA - ZA FUENTE EL NEGRO - RED FUENTE EL NEGRO"
         },
         "geometry": {
             "type": "Point",
@@ -3675,6 +4071,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GRUP CASSA",
+            "Localidad": "*DISEMINADO* ALBESA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 2297,
+            "denominacion": "XARXA-ALBESA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GRUP CASSA",
             "Localidad": "*DISEMINADO* SANTA EULÀLIA DE RIUPRIMER",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -3711,11 +4125,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* ALBESA",
+            "Localidad": "*DISEMINADO* BENAVENT DE SEGRIÀ",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 2297,
-            "denominacion": "XARXA-ALBESA"
+            "idRed": 2317,
+            "denominacion": "XARXA-BENAVENT DE SEGRIÀ"
         },
         "geometry": {
             "type": "Point",
@@ -3734,24 +4148,6 @@
             "Comentario": "-",
             "idRed": 2320,
             "denominacion": "XARXA-ALMENARA ALTA (AGRAMUNT)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* BENAVENT DE SEGRIÀ",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 2317,
-            "denominacion": "XARXA-BENAVENT DE SEGRIÀ"
         },
         "geometry": {
             "type": "Point",
@@ -4556,12 +4952,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
-            "Localidad": "*DISEMINADO* CANET DE MAR",
+            "Gestor": "AYTO. DE SANT ISCLE DE VALLALTA_8193_BARCELONA",
+            "Localidad": "CAN GINEBRA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3244,
-            "denominacion": "XARXA CANET DE MAR"
+            "idRed": 3245,
+            "denominacion": "XARXA SANT ISCLE DE VALLALTA"
         },
         "geometry": {
             "type": "Point",
@@ -4574,12 +4970,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE SANT ISCLE DE VALLALTA_8193_BARCELONA",
-            "Localidad": "CAN GINEBRA",
+            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
+            "Localidad": "*DISEMINADO* CANET DE MAR",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3245,
-            "denominacion": "XARXA SANT ISCLE DE VALLALTA"
+            "idRed": 3244,
+            "denominacion": "XARXA CANET DE MAR"
         },
         "geometry": {
             "type": "Point",
@@ -4863,24 +5259,6 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* CUEVECITAS (LAS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 3452,
-            "denominacion": "AQC-CANDELARIA-RED CUEVECITAS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
             "Localidad": "*DISEMINADO* ARAYA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -4899,11 +5277,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* IGUESTE",
+            "Localidad": "*DISEMINADO* CUEVECITAS (LAS)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3454,
-            "denominacion": "AQC-CANDELARIA-RED IGUESTE"
+            "idRed": 3452,
+            "denominacion": "AQC-CANDELARIA-RED CUEVECITAS"
         },
         "geometry": {
             "type": "Point",
@@ -4989,6 +5367,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* IGUESTE",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 3454,
+            "denominacion": "AQC-CANDELARIA-RED IGUESTE"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
             "Localidad": "*DISEMINADO* CANDELARIA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -5007,11 +5403,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* ESCOBONAL (EL)",
+            "Localidad": "*DISEMINADO* GÜÍMAR",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3491,
-            "denominacion": "AQC-GÜÍMAR-RED ESCOBONAL"
+            "idRed": 3485,
+            "denominacion": "AQC-GÜÍMAR-RED MORRO BLANCO VIEJO"
         },
         "geometry": {
             "type": "Point",
@@ -5025,11 +5421,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* GÜÍMAR",
+            "Localidad": "*DISEMINADO* ESCOBONAL (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3485,
-            "denominacion": "AQC-GÜÍMAR-RED MORRO BLANCO VIEJO"
+            "idRed": 3491,
+            "denominacion": "AQC-GÜÍMAR-RED ESCOBONAL"
         },
         "geometry": {
             "type": "Point",
@@ -5114,24 +5510,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AGUAS DE LORCA, S.A.",
-            "Localidad": "*DISEMINADO* HENARES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 3599,
-            "denominacion": "RED ZARZALICO (LORCA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "VIAQUA S.A",
             "Localidad": "ESPIRITUSANTO",
             "Calidad del agua": "Agua apta para el consumo",
@@ -5174,6 +5552,24 @@
             "Comentario": "-",
             "idRed": 3582,
             "denominacion": "RED SADA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS DE LORCA, S.A.",
+            "Localidad": "*DISEMINADO* HENARES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 3599,
+            "denominacion": "RED ZARZALICO (LORCA)"
         },
         "geometry": {
             "type": "Point",
@@ -5258,6 +5654,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
+            "Localidad": "CASC URBA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 3771,
+            "denominacion": "XARXA DE CAN SORS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "FCC AQUALIA",
             "Localidad": "*DISEMINADO* PORTEZUELO (EL)",
             "Calidad del agua": "Agua apta para el consumo",
@@ -5294,12 +5708,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
-            "Localidad": "CASC URBA",
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* HIDALGA (LA)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 3771,
-            "denominacion": "XARXA DE CAN SORS"
+            "idRed": 3775,
+            "denominacion": "AQC-ARAFO-RED LA HIDALGA"
         },
         "geometry": {
             "type": "Point",
@@ -5532,24 +5946,6 @@
             "Localidad": "*DISEMINADO* SAN MARTIN",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 4485,
-            "denominacion": "KAMPOSANTUKONDOA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EKUIS: SISTEMA DE INFORMACIÓN DE AGUAS DE CONSUMO DE LA CAPV",
-            "Localidad": "*DISEMINADO* SAN MARTIN",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
             "idRed": 4483,
             "denominacion": "ERGOIENA"
         },
@@ -5570,6 +5966,24 @@
             "Comentario": "-",
             "idRed": 4484,
             "denominacion": "IBERONDOA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "EKUIS: SISTEMA DE INFORMACIÓN DE AGUAS DE CONSUMO DE LA CAPV",
+            "Localidad": "*DISEMINADO* SAN MARTIN",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 4485,
+            "denominacion": "KAMPOSANTUKONDOA"
         },
         "geometry": {
             "type": "Point",
@@ -5746,7 +6160,7 @@
         "properties": {
             "Gestor": "AYTO. DE RIBADUMIA_36046_PONTEVEDRA",
             "Localidad": "SISANGANDARA",
-            "Calidad del agua": "Agua no apta para el consumo",
+            "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 4756,
             "denominacion": "RED DISTRIBUCIÓN RIBADUMIA"
@@ -5764,7 +6178,7 @@
         "properties": {
             "Gestor": "AYTO. DE RIBADUMIA_36046_PONTEVEDRA",
             "Localidad": "TABUEIROS",
-            "Calidad del agua": "Agua no apta para el consumo",
+            "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 4756,
             "denominacion": "RED DISTRIBUCIÓN RIBADUMIA"
@@ -5838,8 +6252,8 @@
             "Localidad": "*DISEMINADO* ARESANDIAGA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 4987,
-            "denominacion": "ARBILDU"
+            "idRed": 4986,
+            "denominacion": "ALDEKO"
         },
         "geometry": {
             "type": "Point",
@@ -5856,8 +6270,8 @@
             "Localidad": "*DISEMINADO* ARESANDIAGA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 4986,
-            "denominacion": "ALDEKO"
+            "idRed": 4987,
+            "denominacion": "ARBILDU"
         },
         "geometry": {
             "type": "Point",
@@ -5906,6 +6320,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "COMUNITAT MINA I AIGÜES DE LA SALUT, SA",
+            "Localidad": "CAN CATASÚS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 5202,
+            "denominacion": "COMUNITAT MINA I AIGÜES DE LA SALUT. CAN CATASSUS.(POUS)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "AIGÜES DE BANYOLES, S.A.",
             "Localidad": "*DISEMINADO* FONTCOBERTA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -5930,24 +6362,6 @@
             "Comentario": "-",
             "idRed": 5198,
             "denominacion": "XARXA FONTCOBERTA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "COMUNITAT MINA I AIGÜES DE LA SALUT, SA",
-            "Localidad": "CAN CATASÚS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 5202,
-            "denominacion": "COMUNITAT MINA I AIGÜES DE LA SALUT. CAN CATASSUS.(POUS)"
         },
         "geometry": {
             "type": "Point",
@@ -6033,11 +6447,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUA Y RESIDUOS DEL CAMPO DE GIBRALTAR, S.A. (ARCGISA)",
-            "Localidad": "*DISEMINADO* SAN ROQUE",
+            "Localidad": "*DISEMINADO* CASTELLAR DE LA FRONTERA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5225,
-            "denominacion": "ACGISA-GUADALQUITON-RED DISTRIBUCION"
+            "idRed": 5233,
+            "denominacion": "ACGISA-CASTELLAR DE LA FRA.-RED DISTRIBUCION"
         },
         "geometry": {
             "type": "Point",
@@ -6051,11 +6465,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUA Y RESIDUOS DEL CAMPO DE GIBRALTAR, S.A. (ARCGISA)",
-            "Localidad": "*DISEMINADO* CASTELLAR DE LA FRONTERA",
+            "Localidad": "*DISEMINADO* SAN ROQUE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5233,
-            "denominacion": "ACGISA-CASTELLAR DE LA FRA.-RED DISTRIBUCION"
+            "idRed": 5225,
+            "denominacion": "ACGISA-GUADALQUITON-RED DISTRIBUCION"
         },
         "geometry": {
             "type": "Point",
@@ -6537,11 +6951,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE JUMILLA, S.A.",
-            "Localidad": "*DISEMINADO* CAÑADA DEL TRIGO",
+            "Localidad": "*DISEMINADO* TORRE DEL RICO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5569,
-            "denominacion": "RED CAÑADA DEL TRIGO (JUMILLA)"
+            "idRed": 5568,
+            "denominacion": "RED TORRE DEL RICO (JUMILLA)"
         },
         "geometry": {
             "type": "Point",
@@ -6555,11 +6969,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE JUMILLA, S.A.",
-            "Localidad": "*DISEMINADO* TORRE DEL RICO",
+            "Localidad": "*DISEMINADO* CAÑADA DEL TRIGO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5568,
-            "denominacion": "RED TORRE DEL RICO (JUMILLA)"
+            "idRed": 5569,
+            "denominacion": "RED CAÑADA DEL TRIGO (JUMILLA)"
         },
         "geometry": {
             "type": "Point",
@@ -6861,42 +7275,6 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE LORCA, S.A.",
-            "Localidad": "*DISEMINADO* CASA DE LAS MONJAS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 5738,
-            "denominacion": "RED PURIAS (LORCA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AGUAS DE LORCA, S.A.",
-            "Localidad": "*DISEMINADO* CONVENTOS (LOS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 5738,
-            "denominacion": "RED PURIAS (LORCA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AGUAS DE LORCA, S.A.",
             "Localidad": "*DISEMINADO* ERMITA DEL RAMONETE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -6920,6 +7298,42 @@
             "Comentario": "-",
             "idRed": 5734,
             "denominacion": "RED RAMONETE (LORCA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS DE LORCA, S.A.",
+            "Localidad": "*DISEMINADO* CASA DE LAS MONJAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 5738,
+            "denominacion": "RED PURIAS (LORCA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS DE LORCA, S.A.",
+            "Localidad": "*DISEMINADO* CONVENTOS (LOS)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 5738,
+            "denominacion": "RED PURIAS (LORCA)"
         },
         "geometry": {
             "type": "Point",
@@ -7256,12 +7670,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "HIDROGEA",
-            "Localidad": "*DISEMINADO* SANTA ROSALÍA",
+            "Gestor": "AYTO. DE A GUARDA_36023_PONTEVEDRA",
+            "Localidad": "CORUTO VIEJO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5883,
-            "denominacion": "SANTA ROSALIA (TORREPACHECO)"
+            "idRed": 5888,
+            "denominacion": "RED DE DISTRIBUCIÓN GUARDA A-ZA GUARDA A"
         },
         "geometry": {
             "type": "Point",
@@ -7275,11 +7689,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "HIDROGEA",
-            "Localidad": "*DISEMINADO* DOLORES",
+            "Localidad": "*DISEMINADO* SANTA ROSALÍA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5884,
-            "denominacion": "LOS DOLORES (TORREPACHECO)"
+            "idRed": 5883,
+            "denominacion": "SANTA ROSALIA (TORREPACHECO)"
         },
         "geometry": {
             "type": "Point",
@@ -7346,12 +7760,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE A GUARDA_36023_PONTEVEDRA",
-            "Localidad": "CORUTO VIEJO",
+            "Gestor": "HIDROGEA",
+            "Localidad": "*DISEMINADO* DOLORES",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 5888,
-            "denominacion": "RED DE DISTRIBUCIÓN GUARDA A-ZA GUARDA A"
+            "idRed": 5884,
+            "denominacion": "LOS DOLORES (TORREPACHECO)"
         },
         "geometry": {
             "type": "Point",
@@ -7652,24 +8066,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "EMPRESA PROVINCIAL DE AGUAS DE CÓRDOBA S.A.",
-            "Localidad": "*DISEMINADO* ALMODÓVAR DEL RÍO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 6016,
-            "denominacion": "AYTO-ALMODOVAR DEL RIO-RED ALMODOVAR DEL RIO"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "GRUP CASSA",
             "Localidad": "*DISEMINADO* PLA DEL PENEDÈS (EL)",
             "Calidad del agua": "Agua apta para el consumo",
@@ -7712,60 +8108,6 @@
             "Comentario": "-",
             "idRed": 6048,
             "denominacion": "CAID(CASSA AIGÜES I DEPURACIÓ)PALAU-SOLITÁ I PLEGAMANS."
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* TEGUESTE CENTRO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 6025,
-            "denominacion": "AQC-TEGUESTE-RED BARDONA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "TEGUESTE CASCO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 6025,
-            "denominacion": "AQC-TEGUESTE-RED BARDONA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "COMPANYIA GENERAL D'AIGÜES DE CATALUNYA, SA",
-            "Localidad": "*DISEMINADO* SANT JOAN",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 6049,
-            "denominacion": "XARXA EL REBATO TORRE RAMONA (SUBIRATS)"
         },
         "geometry": {
             "type": "Point",
@@ -8751,6 +9093,42 @@
         "type": "Feature",
         "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* FORNELLS-PARK",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7087,
+            "denominacion": "XARXA FORNELLS DE LA SELVA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SELVA (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7087,
+            "denominacion": "XARXA FORNELLS DE LA SELVA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
             "Localidad": "*DISEMINADO* TORTELLÀ",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -8877,6 +9255,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SERINYÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7120,
+            "denominacion": "XARXA SERINYÀ"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
             "Localidad": "VEÏNAT DE CAN BOSC",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -8954,24 +9350,6 @@
             "Comentario": "-",
             "idRed": 7094,
             "denominacion": "XARXA CAMPLLONG-URBANITZACIÓ LA RECTORIA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "PROVEÏMENTS D'AIGUA SA",
-            "Localidad": "*DISEMINADO* SERINYÀ",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 7120,
-            "denominacion": "XARXA SERINYÀ"
         },
         "geometry": {
             "type": "Point",
@@ -9165,11 +9543,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
-            "Localidad": "*DISEMINADO* BRUNYOLA",
+            "Localidad": "*DISEMINADO* RIUDARENES",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 7126,
-            "denominacion": "XARXA SANT MARTÍ SAPRESA"
+            "idRed": 7125,
+            "denominacion": "XARXA RIUDARENES"
         },
         "geometry": {
             "type": "Point",
@@ -9183,11 +9561,65 @@
         "type": "Feature",
         "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
-            "Localidad": "*DISEMINADO* SANT MARTÍ SAPRESA",
+            "Localidad": "*DISEMINADO* SANT JORDI DESVALLS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 7126,
-            "denominacion": "XARXA SANT MARTÍ SAPRESA"
+            "idRed": 7113,
+            "denominacion": "XARXA SANT JORDI DESVALLS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SOBRÀNIGUES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7113,
+            "denominacion": "XARXA SANT JORDI DESVALLS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* VEÏNAT DE DIANA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7113,
+            "denominacion": "XARXA SANT JORDI DESVALLS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "VEÏNAT DE DIANA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7113,
+            "denominacion": "XARXA SANT JORDI DESVALLS"
         },
         "geometry": {
             "type": "Point",
@@ -9236,12 +9668,48 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE PUNTALLANA_38030_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* PUNTALLANA",
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* BRUNYOLA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 7139,
-            "denominacion": "AYTO. PUNTALLANA-RED EL PUEBLO"
+            "idRed": 7126,
+            "denominacion": "XARXA SANT MARTÍ SAPRESA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SANT MARTÍ SAPRESA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7126,
+            "denominacion": "XARXA SANT MARTÍ SAPRESA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE PUNTALLANA_38030_SANTA CRUZ DE TENERIFE",
+            "Localidad": "*DISEMINADO* GALGA (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7141,
+            "denominacion": "AYTO. PUNTALLANA-RED LA GALGA"
         },
         "geometry": {
             "type": "Point",
@@ -9273,11 +9741,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AYTO. DE PUNTALLANA_38030_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* GALGA (LA)",
+            "Localidad": "*DISEMINADO* PUNTALLANA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 7141,
-            "denominacion": "AYTO. PUNTALLANA-RED LA GALGA"
+            "idRed": 7139,
+            "denominacion": "AYTO. PUNTALLANA-RED EL PUEBLO"
         },
         "geometry": {
             "type": "Point",
@@ -9422,6 +9890,330 @@
             "Comentario": "-",
             "idRed": 7133,
             "denominacion": "XARXA SANT PRIVAT D'EN BAS NUCLI ANTIC"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* JOANETES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7136,
+            "denominacion": "XARXA LA PINYA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* MALLOL (EL)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7136,
+            "denominacion": "XARXA LA PINYA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* PINYA (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7136,
+            "denominacion": "XARXA LA PINYA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SANT PRIVAT D'EN BAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7136,
+            "denominacion": "XARXA LA PINYA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE CARRERA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE LLIERCA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE MONARS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE SANT EUDALD",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE SANT MIQUEL DE PERA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE TALAIXÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE TORALLES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DE VILARS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DEL CÓS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DEL CÓS-LA COMETA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "BARRI DELS ANGLES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* BARRI DE FLUVIÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* BARRI DEL CÓS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* OIX",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 7103,
+            "denominacion": "XARXA MONTAGUT"
         },
         "geometry": {
             "type": "Point",
@@ -9620,24 +10412,6 @@
             "Comentario": "-",
             "idRed": 7368,
             "denominacion": "RED BENICASSIM 3 / LAS VILLAS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* FUENTES DE RUBIELOS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 7354,
-            "denominacion": "SAS FUENTES DE RUBIELOS RED DE DISTRIBUCIÓN"
         },
         "geometry": {
             "type": "Point",
@@ -10100,120 +10874,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* SINGRA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8011,
-            "denominacion": "SAS SINGRA RED"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
             "Localidad": "*DISEMINADO* MATANZA DE ACENTEJO (LA)",
             "Calidad del agua": "Agua no apta para el consumo",
             "Comentario": "Por incumplimiento del fluoruro, esta red de distribución tiene restricción de uso. El agua no podrá ser utilizada para beber ni preparar alimentos para niños de hasta 8 años de edad.",
             "idRed": 8023,
             "denominacion": "AYTO. LA MATANZA RED CAMINO NUEVO"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* SAN ANTONIO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8024,
-            "denominacion": "AYTO. LA MATANZA RED LOS FRAILES"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* CALETON (EL)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8021,
-            "denominacion": "AYTO. LA MATANZA RED EL CALETÓN"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* SAN CRISTÓBAL",
-            "Calidad del agua": "Agua no apta para el consumo",
-            "Comentario": "Por incumplimiento del fluoruro, esta red de distribución tiene restricción de uso. El agua no podrá ser utilizada para beber ni preparar alimentos para niños de hasta 8 años de edad.",
-            "idRed": 8022,
-            "denominacion": "AYTO. LA MATANZA RED LA VICA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* ACENTEJO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8019,
-            "denominacion": "AYTO. LA MATANZA RED LA RESBALA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE LA MATANZA DE ACENTEJO_38025_SANTA CRUZ DE TENERIFE",
-            "Localidad": "*DISEMINADO* BREÑAS (LAS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8019,
-            "denominacion": "AYTO. LA MATANZA RED LA RESBALA"
         },
         "geometry": {
             "type": "Point",
@@ -10389,24 +11055,6 @@
         "type": "Feature",
         "properties": {
             "Gestor": "ALTOS RIEGOS.S.L.",
-            "Localidad": "*DISEMINADO* SAN ANTONIO DE BENAGÉBER",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8318,
-            "denominacion": "RED SAN ANTONIO DE BENAGEBER 3-INDUSTRIAS Y OTROS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "ALTOS RIEGOS.S.L.",
             "Localidad": "*DISEMINADO* PATERNA",
             "Calidad del agua": "Agua no apta para el consumo",
             "Comentario": "AGUA NO APTA, EN ESPECIAL, PARA BEBIDA POR LACTANTES Y MUJERES EMBARAZADAS, ASÍ COMO PARA PREPARADO DE ALIMENTOS INFANTILES, pudiéndose utilizar para cualquier otro uso",
@@ -10424,12 +11072,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* SANT FRANCESC DE FORMENTERA",
+            "Gestor": "ALTOS RIEGOS.S.L.",
+            "Localidad": "*DISEMINADO* SAN ANTONIO DE BENAGÉBER",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 8341,
-            "denominacion": "RED ES PUJOLS-SA ROQUETA"
+            "idRed": 8318,
+            "denominacion": "RED SAN ANTONIO DE BENAGEBER 3-INDUSTRIAS Y OTROS"
         },
         "geometry": {
             "type": "Point",
@@ -10464,8 +11112,8 @@
             "Localidad": "*DISEMINADO* SANT FRANCESC DE FORMENTERA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 8342,
-            "denominacion": "RED SANT FERRAN-LA SAVINA-SANT FRANCESC-SES BARDETES"
+            "idRed": 8341,
+            "denominacion": "RED ES PUJOLS-SA ROQUETA"
         },
         "geometry": {
             "type": "Point",
@@ -10574,24 +11222,6 @@
             "Comentario": "-",
             "idRed": 8502,
             "denominacion": "XARXA DE MASIES DE LLORET"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* PANTICOSA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8517,
-            "denominacion": "ARA PANTICOSA RED"
         },
         "geometry": {
             "type": "Point",
@@ -11114,168 +11744,6 @@
             "Comentario": "-",
             "idRed": 8587,
             "denominacion": "EMUASA RED EL VALLE (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* ALJUCER",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* CARRIL DE LOS PENCHOS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* ERA ALTA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* ERMITA DE BURGOS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* NONDUERMAS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* PEDRIÑANES (LOS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* PUEBLA DE SOTO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* SAN JOSÉ DE LA MONTAÑA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "EMUASA",
-            "Localidad": "*DISEMINADO* TORRE MOLINA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 8589,
-            "denominacion": "EMUASA RED CONTRAPARADA (MURCIA)"
         },
         "geometry": {
             "type": "Point",
@@ -11955,6 +12423,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GRUP CASSA",
+            "Localidad": "*DISEMINADO* TORRE DE FLUVIÀ (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9078,
+            "denominacion": "XARXA-LA TORRE DE FLUVIÀ (CUBELLS)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GRUP CASSA",
             "Localidad": "*DISEMINADO* MARTINET",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -11978,24 +12464,6 @@
             "Comentario": "-",
             "idRed": 9080,
             "denominacion": "XARXA-MONTELLÀ (MONTELLÀ I MARTINET)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* TORRE DE FLUVIÀ (LA)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 9078,
-            "denominacion": "XARXA-LA TORRE DE FLUVIÀ (CUBELLS)"
         },
         "geometry": {
             "type": "Point",
@@ -12080,12 +12548,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "CETURSA SIERRA NEVADA, S. A.",
-            "Localidad": "*DISEMINADO* DÍLAR",
+            "Gestor": "AYTO. DE VILLANUEVA DEL ROSARIO_29096_MÁLAGA",
+            "Localidad": "VILLANUEVA DEL ROSARIO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 9359,
-            "denominacion": "CETURSA - MONACHIL - RED LA LAGUNA"
+            "idRed": 9294,
+            "denominacion": "AYUNTAMIENTO VILLANUEVA DEL ROSARIO RED DE DISTRIBUCION DE VILLANUEVA DEL ROSARIO"
         },
         "geometry": {
             "type": "Point",
@@ -12104,6 +12572,24 @@
             "Comentario": "-",
             "idRed": 9358,
             "denominacion": "CETURSA - MONACHIL - RED DE BORREGUILES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CETURSA SIERRA NEVADA, S. A.",
+            "Localidad": "*DISEMINADO* DÍLAR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9359,
+            "denominacion": "CETURSA - MONACHIL - RED LA LAGUNA"
         },
         "geometry": {
             "type": "Point",
@@ -12152,42 +12638,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GESTION DE AGUAS DEL LEVANTE ALMERIENSE S.A. (GALASA)",
-            "Localidad": "*DISEMINADO* PORTEROS (LOS)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 9370,
-            "denominacion": "GALASA - ZA COLLADO DE TÍJOLA - RED DE VILLEGAS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GESTION DE AGUAS DEL LEVANTE ALMERIENSE S.A. (GALASA)",
-            "Localidad": "*DISEMINADO* TÍJOLA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 9370,
-            "denominacion": "GALASA - ZA COLLADO DE TÍJOLA - RED DE VILLEGAS"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE MOECHE_15049_A CORUÑA",
             "Localidad": "RAMESQUIDO",
             "Calidad del agua": "Agua apta para el consumo",
@@ -12224,6 +12674,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* PUERTO LUMBRERAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9425,
+            "denominacion": "AQC-RED GOÑAR(PUERTO LUMBRERAS)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
             "Localidad": "*DISEMINADO* LORQUÍ",
             "Calidad del agua": "Agua apta para el consumo",
@@ -12248,24 +12716,6 @@
             "Comentario": "-",
             "idRed": 9424,
             "denominacion": "RED PABLO NERUDA (LORQUI)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* PUERTO LUMBRERAS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 9425,
-            "denominacion": "AQC-RED GOÑAR(PUERTO LUMBRERAS)"
         },
         "geometry": {
             "type": "Point",
@@ -12512,12 +12962,84 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* MONTE LOPE-ÁLVAREZ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9601,
+            "denominacion": "AQS-MARTOS-RED SIERRA GRANDE"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "ACCIONA AGUA SERVICIOS, S.L.U.",
             "Localidad": "*DISEMINADO* RICOTE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 9608,
             "denominacion": "RED CAMPO DE RICOTE-RICOTE"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE ALFARNATEJO_29004_MÁLAGA",
+            "Localidad": "*DISEMINADO* ALFARNATEJO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9603,
+            "denominacion": "AYUNTAMIENTO DE ALFARNATEJO RED DE DISEMINADO"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "GALERAS ALTAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9589,
+            "denominacion": "RED DE DISTRIBUCIÓN ALTEA - 2"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "GALERAS BAJAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9589,
+            "denominacion": "RED DE DISTRIBUCIÓN ALTEA - 2"
         },
         "geometry": {
             "type": "Point",
@@ -12566,12 +13088,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "PROVEÏMENTS D'AIGUA SA - GIRONA SA U.T.E",
-            "Localidad": "URBANITZACIÓ TURIST CLUB",
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SANT JOAN DE MOLLET",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 9634,
-            "denominacion": "XARXA TURIST CLUB"
+            "idRed": 9632,
+            "denominacion": "XARXA SANT JOAN DE MOLLET"
         },
         "geometry": {
             "type": "Point",
@@ -12584,12 +13106,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "PROVEÏMENTS D'AIGUA SA",
-            "Localidad": "*DISEMINADO* SANT JOAN DE MOLLET",
+            "Gestor": "PROVEÏMENTS D'AIGUA SA - GIRONA SA U.T.E",
+            "Localidad": "URBANITZACIÓ TURIST CLUB",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 9632,
-            "denominacion": "XARXA SANT JOAN DE MOLLET"
+            "idRed": 9634,
+            "denominacion": "XARXA TURIST CLUB"
         },
         "geometry": {
             "type": "Point",
@@ -12626,6 +13148,24 @@
             "Comentario": "-",
             "idRed": 9621,
             "denominacion": "RED-PEDANIA ALGAIDA-ARCHENA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS DEL HUESNA MP,SLU",
+            "Localidad": "MADROÑO (EL)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 9676,
+            "denominacion": "AH-EL MADROÑO-RED EL MADROÑO"
         },
         "geometry": {
             "type": "Point",
@@ -12716,24 +13256,6 @@
             "Comentario": "-",
             "idRed": 9762,
             "denominacion": "RED DISTRIBUCION AREAS-ZA AREAS-TRABADA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE ULLASTRET_17205_GIRONA",
-            "Localidad": "*DISEMINADO* ULLASTRET",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 9765,
-            "denominacion": "XARXA DISTRIBUCIÓ ULLASTRET"
         },
         "geometry": {
             "type": "Point",
@@ -13827,11 +14349,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* MACASTRE",
+            "Localidad": "URBANIZACIÓN LLANOREL",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14110,
-            "denominacion": "RED DE DISTRIBUCIÓN DE MACASTRE-2-URB. CAÑADA DEL PINAR"
+            "idRed": 14109,
+            "denominacion": "RED DE DISTRIBUCIÓN DE MACASTRE-3-URB.LLANOREL"
         },
         "geometry": {
             "type": "Point",
@@ -13845,11 +14367,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "URBANIZACIÓN LLANOREL",
+            "Localidad": "*DISEMINADO* MACASTRE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14109,
-            "denominacion": "RED DE DISTRIBUCIÓN DE MACASTRE-3-URB.LLANOREL"
+            "idRed": 14110,
+            "denominacion": "RED DE DISTRIBUCIÓN DE MACASTRE-2-URB. CAÑADA DEL PINAR"
         },
         "geometry": {
             "type": "Point",
@@ -13917,11 +14439,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* TINDAYA",
+            "Localidad": "*DISEMINADO* CALDERETA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14224,
-            "denominacion": "CAAF LA OLIVA RED TINDAYA"
+            "idRed": 14225,
+            "denominacion": "CAAF LA OLIVA RED LA CALDERETA"
         },
         "geometry": {
             "type": "Point",
@@ -13935,11 +14457,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* CALDERETA",
+            "Localidad": "*DISEMINADO* TINDAYA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14225,
-            "denominacion": "CAAF LA OLIVA RED LA CALDERETA"
+            "idRed": 14224,
+            "denominacion": "CAAF LA OLIVA RED TINDAYA"
         },
         "geometry": {
             "type": "Point",
@@ -14186,6 +14708,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "*DISEMINADO* BERRUECO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14680,
+            "denominacion": "AYTO BERRUECO RED"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "GRUP CASSA",
             "Localidad": "AMPLIACIÓ DEL POBLE",
             "Calidad del agua": "Agua apta para el consumo",
@@ -14258,24 +14798,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* BERRUECO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14680,
-            "denominacion": "AYTO BERRUECO RED"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE ALCÓNTAR_4008_ALMERÍA",
             "Localidad": "DOMENES (LOS)",
             "Calidad del agua": "Agua apta para el consumo",
@@ -14312,12 +14834,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE VILADEMULS_17218_GIRONA",
-            "Localidad": "*DISEMINADO* ORFES",
+            "Gestor": "AYTO. DE CABANELLES_17031_GIRONA",
+            "Localidad": "*DISEMINADO* ESPINAVESSA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14802,
-            "denominacion": "XARXA ORFES"
+            "idRed": 14793,
+            "denominacion": "XARXA ESPINAVESSA"
         },
         "geometry": {
             "type": "Point",
@@ -14330,12 +14852,30 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE CABANELLES_17031_GIRONA",
-            "Localidad": "*DISEMINADO* ESPINAVESSA",
+            "Gestor": "GRUP CASSA",
+            "Localidad": "*DISEMINADO* SANT MARTÍ D'ALBARS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14793,
-            "denominacion": "XARXA ESPINAVESSA"
+            "idRed": 14805,
+            "denominacion": "XARXA BEULAIGUA (SANT MARTÍ D'ALBARS)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE VILADEMULS_17218_GIRONA",
+            "Localidad": "*DISEMINADO* ORFES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14802,
+            "denominacion": "XARXA ORFES"
         },
         "geometry": {
             "type": "Point",
@@ -14420,24 +14960,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* SANT MARTÍ D'ALBARS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14805,
-            "denominacion": "XARXA BEULAIGUA (SANT MARTÍ D'ALBARS)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE AGRES_3003_ALACANT/ALICANTE",
             "Localidad": "*DISEMINADO* AGRES",
             "Calidad del agua": "Agua no apta para el consumo",
@@ -14493,6 +15015,24 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
+            "Localidad": "*DISEMINADO* GINIGINÁMAR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14867,
+            "denominacion": "CAAF TUINEJE RED GINIGINAMAR"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
             "Localidad": "*DISEMINADO* TARAJALEJO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -14529,11 +15069,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* GINIGINÁMAR",
+            "Localidad": "*DISEMINADO* PARED (LA)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14867,
-            "denominacion": "CAAF TUINEJE RED GINIGINAMAR"
+            "idRed": 14874,
+            "denominacion": "CAAF PÁJARA RED LA PARED"
         },
         "geometry": {
             "type": "Point",
@@ -14547,11 +15087,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* TOTO",
+            "Localidad": "URBANIZACIÓN LA PARED",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14871,
-            "denominacion": "CAAF PÁJARA RED EL CORTIJO"
+            "idRed": 14874,
+            "denominacion": "CAAF PÁJARA RED LA PARED"
         },
         "geometry": {
             "type": "Point",
@@ -14601,29 +15141,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* PARED (LA)",
+            "Localidad": "*DISEMINADO* TOTO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14874,
-            "denominacion": "CAAF PÁJARA RED LA PARED"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "URBANIZACIÓN LA PARED",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14874,
-            "denominacion": "CAAF PÁJARA RED LA PARED"
+            "idRed": 14871,
+            "denominacion": "CAAF PÁJARA RED EL CORTIJO"
         },
         "geometry": {
             "type": "Point",
@@ -14816,24 +15338,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE SANT PAU DE SEGÚRIES_17177_GIRONA",
-            "Localidad": "*DISEMINADO* SANT PAU DE SEGÚRIES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14930,
-            "denominacion": "XARXA DE SANT PAU DE SEGÚRIES"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE AGULLANA_17001_GIRONA",
             "Localidad": "*DISEMINADO* ESTRADA (L')",
             "Calidad del agua": "Agua apta para el consumo",
@@ -14852,12 +15356,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "SERVEIS MUNICIPALS SANT QUIRZE",
-            "Localidad": "*DISEMINADO* COLÒNIA CASTELLTORT (LA)",
+            "Gestor": "AYTO. DE SANT PAU DE SEGÚRIES_17177_GIRONA",
+            "Localidad": "*DISEMINADO* SANT PAU DE SEGÚRIES",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14964,
-            "denominacion": "XARXA CAN LLOBET - SANT QUIRZE DEL VALLÈS"
+            "idRed": 14930,
+            "denominacion": "XARXA DE SANT PAU DE SEGÚRIES"
         },
         "geometry": {
             "type": "Point",
@@ -14870,12 +15374,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* SANTA FE DEL PENEDÈS",
+            "Gestor": "SERVEIS MUNICIPALS SANT QUIRZE",
+            "Localidad": "*DISEMINADO* COLÒNIA CASTELLTORT (LA)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14959,
-            "denominacion": "XARXA DISTRIBUCIÓ SANTA FE DEL PENEDÈS"
+            "idRed": 14964,
+            "denominacion": "XARXA CAN LLOBET - SANT QUIRZE DEL VALLÈS"
         },
         "geometry": {
             "type": "Point",
@@ -14942,12 +15446,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "ABASTAMENTS D'AIGUA DEL TORDERA SL",
-            "Localidad": "URBANITZACIÓ EL MAS MÓRA",
+            "Gestor": "GRUP CASSA",
+            "Localidad": "*DISEMINADO* SANTA FE DEL PENEDÈS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14971,
-            "denominacion": "XARXA DE MAS MORA"
+            "idRed": 14959,
+            "denominacion": "XARXA DISTRIBUCIÓ SANTA FE DEL PENEDÈS"
         },
         "geometry": {
             "type": "Point",
@@ -14966,42 +15470,6 @@
             "Comentario": "-",
             "idRed": 14972,
             "denominacion": "XARXA DE SANT DANIEL"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "BARRI CAN CRUSET",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14966,
-            "denominacion": "XARXA CAID RODAMILANS (SANT MARTÍ SARROCA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "BARRI CANTARELLES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 14966,
-            "denominacion": "XARXA CAID RODAMILANS (SANT MARTÍ SARROCA)"
         },
         "geometry": {
             "type": "Point",
@@ -15074,6 +15542,60 @@
             "Comentario": "-",
             "idRed": 14957,
             "denominacion": "XARXA CAID LA MÚNIA-CAL NOIA-CONILLERES (CASTELLVÍ DE LA MARCA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ABASTAMENTS D'AIGUA DEL TORDERA SL",
+            "Localidad": "URBANITZACIÓ EL MAS MÓRA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14971,
+            "denominacion": "XARXA DE MAS MORA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GRUP CASSA",
+            "Localidad": "BARRI CAN CRUSET",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14966,
+            "denominacion": "XARXA CAID RODAMILANS (SANT MARTÍ SARROCA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "GRUP CASSA",
+            "Localidad": "BARRI CANTARELLES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14966,
+            "denominacion": "XARXA CAID RODAMILANS (SANT MARTÍ SARROCA)"
         },
         "geometry": {
             "type": "Point",
@@ -15162,24 +15684,6 @@
             "Localidad": "URBANITZACIÓ LES FERRERES",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 14980,
-            "denominacion": "AQUALIA.AGREGAT RURAL L'ESPLAI"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "URBANITZACIÓ LES FERRERES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
             "idRed": 14984,
             "denominacion": "AQUALIA LES FARRERES SECTOR ALT - XARXA ABASTAMENT"
         },
@@ -15213,11 +15717,47 @@
         "type": "Feature",
         "properties": {
             "Gestor": "FCC AQUALIA",
+            "Localidad": "URBANITZACIÓ LES FERRERES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 14980,
+            "denominacion": "AQUALIA.AGREGAT RURAL L'ESPLAI"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
             "Localidad": "URBANITZACIÓ AGORA PARC",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
             "idRed": 14981,
             "denominacion": "AGORA PARK (TORDERA) - XARXA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* GUARDIA DE JAÉN (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15033,
+            "denominacion": "AQS-LAS CUMBRES (LA GUARDIA)-RED DISTRIBUCIÓN LAS CUMBRES"
         },
         "geometry": {
             "type": "Point",
@@ -15254,24 +15794,6 @@
             "Comentario": "-",
             "idRed": 15025,
             "denominacion": "XARXA CAID LA BLEDA (SANT MARTÍ SARROCA)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "*DISEMINADO* GUARDIA DE JAÉN (LA)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 15033,
-            "denominacion": "AQS-LAS CUMBRES (LA GUARDIA)-RED DISTRIBUCIÓN LAS CUMBRES"
         },
         "geometry": {
             "type": "Point",
@@ -15590,12 +16112,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE COSTUR_12049_CASTELLÓ/CASTELLÓN",
-            "Localidad": "MASDAVALL",
+            "Gestor": "FACSA",
+            "Localidad": "BOQUERO (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 15226,
-            "denominacion": "RED MAS D'AVALL"
+            "idRed": 15228,
+            "denominacion": "RED URBANIZACIONES - POBLA DE TORNESA"
         },
         "geometry": {
             "type": "Point",
@@ -15632,6 +16154,24 @@
             "Comentario": "-",
             "idRed": 15204,
             "denominacion": "RED RIBERA CABANES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE COSTUR_12049_CASTELLÓ/CASTELLÓN",
+            "Localidad": "MASDAVALL",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15226,
+            "denominacion": "RED MAS D'AVALL"
         },
         "geometry": {
             "type": "Point",
@@ -16004,12 +16544,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
-            "Localidad": "*DISEMINADO* AGUA DE BUEYES",
+            "Gestor": "AYTO. DE ESPOLLA_17064_GIRONA",
+            "Localidad": "*DISEMINADO* ESPOLLA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 15580,
-            "denominacion": "CAAF ANTIGUA RED AGUA DE BUEYES"
+            "idRed": 15461,
+            "denominacion": "XARXA ESPOLLA"
         },
         "geometry": {
             "type": "Point",
@@ -16028,6 +16568,24 @@
             "Comentario": "-",
             "idRed": 15579,
             "denominacion": "CAAF PTO DEL ROSARIO RED GUISGUEY"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CONSORCIO DE ABASTECIMIENTO DE AGUAS A FUERTEVENTURA",
+            "Localidad": "*DISEMINADO* AGUA DE BUEYES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15580,
+            "denominacion": "CAAF ANTIGUA RED AGUA DE BUEYES"
         },
         "geometry": {
             "type": "Point",
@@ -16136,6 +16694,24 @@
             "Comentario": "-",
             "idRed": 15678,
             "denominacion": "AQS-JAÉN-RED PUENTE NUEVO"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE SANT JULIÀ DEL LLOR I BONMATÍ_17903_GIRONA",
+            "Localidad": "*DISEMINADO* SANT JULIÀ DEL LLOR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15657,
+            "denominacion": "XARXA SANT JULIÀ DEL LLOR"
         },
         "geometry": {
             "type": "Point",
@@ -16328,24 +16904,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE BIURE_17234_GIRONA",
-            "Localidad": "*DISEMINADO* BIURE",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 15761,
-            "denominacion": "XARXA DE BIURE"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE ARBO_36001_PONTEVEDRA",
             "Localidad": "PONTECABALEIROS",
             "Calidad del agua": "Agua apta para el consumo",
@@ -16364,12 +16922,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE SANT MIQUEL DE FLUVIÀ_17175_GIRONA",
-            "Localidad": "*DISEMINADO* SANT MIQUEL DE FLUVIÀ",
+            "Gestor": "AYTO. DE BIURE_17234_GIRONA",
+            "Localidad": "*DISEMINADO* BIURE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 15769,
-            "denominacion": "XARXA SANT MIQUEL DE FLUVIÀ"
+            "idRed": 15761,
+            "denominacion": "XARXA DE BIURE"
         },
         "geometry": {
             "type": "Point",
@@ -16388,6 +16946,24 @@
             "Comentario": "-",
             "idRed": 15763,
             "denominacion": "XARXA BORRASSÀ"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE SANT MIQUEL DE FLUVIÀ_17175_GIRONA",
+            "Localidad": "*DISEMINADO* SANT MIQUEL DE FLUVIÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15769,
+            "denominacion": "XARXA SANT MIQUEL DE FLUVIÀ"
         },
         "geometry": {
             "type": "Point",
@@ -16419,11 +16995,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE LOS VERDIALES S.A.",
-            "Localidad": "*DISEMINADO* CAMPO DE CÁMARA",
+            "Localidad": "*DISEMINADO* BARRANCO DE ZAFRA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 15785,
-            "denominacion": "AGUAS DE LOS VEERDIALES S.A. RED DE DISTRIBUCION PUERTO MARIN-LOS RUBIOS"
+            "idRed": 15784,
+            "denominacion": "AGUAS DE LOS VERDIALES S.A. RED DE DISTRIBUCION PUENTE HIERRO"
         },
         "geometry": {
             "type": "Point",
@@ -16437,11 +17013,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE LOS VERDIALES S.A.",
-            "Localidad": "*DISEMINADO* BARRANCO DE ZAFRA",
+            "Localidad": "*DISEMINADO* CAMPO DE CÁMARA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 15784,
-            "denominacion": "AGUAS DE LOS VERDIALES S.A. RED DE DISTRIBUCION PUENTE HIERRO"
+            "idRed": 15785,
+            "denominacion": "AGUAS DE LOS VEERDIALES S.A. RED DE DISTRIBUCION PUERTO MARIN-LOS RUBIOS"
         },
         "geometry": {
             "type": "Point",
@@ -16490,6 +17066,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "AYTO. DE ULTRAMORT_17203_GIRONA",
+            "Localidad": "*DISEMINADO* ULTRAMORT",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 15780,
+            "denominacion": "XARXA ULTRAMORT"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "AYTO. DE GARRIGOLES_17076_GIRONA",
             "Localidad": "*DISEMINADO* GARRIGOLES",
             "Calidad del agua": "Agua apta para el consumo",
@@ -16514,24 +17108,6 @@
             "Comentario": "-",
             "idRed": 15778,
             "denominacion": "XARXA DE GARRIGOLES"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE ULTRAMORT_17203_GIRONA",
-            "Localidad": "*DISEMINADO* ULTRAMORT",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 15780,
-            "denominacion": "XARXA ULTRAMORT"
         },
         "geometry": {
             "type": "Point",
@@ -16622,6 +17198,24 @@
             "Comentario": "-",
             "idRed": 16046,
             "denominacion": "XARXA VIDRÀ"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "ESPINA & DELFÍN, S. L.",
+            "Localidad": "LIÑARCOBO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 16032,
+            "denominacion": "RED MESÍA-ZA MESÍA"
         },
         "geometry": {
             "type": "Point",
@@ -17036,6 +17630,24 @@
             "Comentario": "-",
             "idRed": 16356,
             "denominacion": "CONSORCIO DEL AGUA DE LANZAROTE-TEGUISE-RED LOS VALLES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "*DISEMINADO* ALBUDEITE",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 16357,
+            "denominacion": "AQC-RED POLÍGONO ALBUDEITE"
         },
         "geometry": {
             "type": "Point",
@@ -18183,6 +18795,60 @@
         "type": "Feature",
         "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SALITJA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 20374,
+            "denominacion": "XARXA VILOBI D'ONYAR-CAN TARRE-SALITJA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* SANT DALMAI",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 20374,
+            "denominacion": "XARXA VILOBI D'ONYAR-CAN TARRE-SALITJA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
+            "Localidad": "*DISEMINADO* VILOBÍ D'ONYAR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 20374,
+            "denominacion": "XARXA VILOBI D'ONYAR-CAN TARRE-SALITJA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "PROVEÏMENTS D'AIGUA SA",
             "Localidad": "*DISEMINADO* AVINYONET DE PUIGVENTÓS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
@@ -18344,6 +19010,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
+            "Localidad": "CASC URBÀ",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 20487,
+            "denominacion": "XARXA VALLROMANES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "PROVEÏMENTS D'AIGUA SA",
             "Localidad": "*DISEMINADO* BESCANÓ",
             "Calidad del agua": "Agua apta para el consumo",
@@ -18386,24 +19070,6 @@
             "Comentario": "-",
             "idRed": 20448,
             "denominacion": "XARXA BESCANÓ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
-            "Localidad": "CASC URBÀ",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 20487,
-            "denominacion": "XARXA VALLROMANES"
         },
         "geometry": {
             "type": "Point",
@@ -18722,6 +19388,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "VIAQUA S.A",
+            "Localidad": "CALVARIO (O) E FEIRA (A)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 21145,
+            "denominacion": "RED CRISTIÑADE - ZA CRISTIÑADE-PONTEAREAS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "AYTO. DE EL MONTMELL_43090_TARRAGONA",
             "Localidad": "CANFERRE",
             "Calidad del agua": "Agua apta para el consumo",
@@ -18884,96 +19568,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE FOIXÀ_17068_GIRONA",
-            "Localidad": "*DISEMINADO* CUELLS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21233,
-            "denominacion": "FOIXÀ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE FOIXÀ_17068_GIRONA",
-            "Localidad": "*DISEMINADO* MASOS",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21233,
-            "denominacion": "FOIXÀ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE FOIXÀ_17068_GIRONA",
-            "Localidad": "*DISEMINADO* SALA (LA)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21233,
-            "denominacion": "FOIXÀ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE FOIXÀ_17068_GIRONA",
-            "Localidad": "*DISEMINADO* SANT LLORENÇ DE LES ARENES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21233,
-            "denominacion": "FOIXÀ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE FOIXÀ_17068_GIRONA",
-            "Localidad": "*DISEMINADO* VILA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21233,
-            "denominacion": "FOIXÀ"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AGUAS DEL TORCAL S.A.",
             "Localidad": "*DISEMINADO* JOYA (LA)",
             "Calidad del agua": "Agua apta para el consumo",
@@ -19082,6 +19676,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "AYTO. DE DOZÓN_36016_PONTEVEDRA",
+            "Localidad": "MIZOITE DE ABAJO",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 21456,
+            "denominacion": "RED DISTRIBUCIÓN FONTESECA ZA-DOZÓN"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "AYTO. DE ARTEIXO_15005_A CORUÑA",
             "Localidad": "CALDOPAZO",
             "Calidad del agua": "Agua apta para el consumo",
@@ -19106,24 +19718,6 @@
             "Comentario": "-",
             "idRed": 21410,
             "denominacion": "RED ABASTECIMIENTO ARTEIXO-ZA ARTEIXO"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE DOZÓN_36016_PONTEVEDRA",
-            "Localidad": "MIZOITE DE ABAJO",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21456,
-            "denominacion": "RED DISTRIBUCIÓN FONTESECA ZA-DOZÓN"
         },
         "geometry": {
             "type": "Point",
@@ -19424,12 +20018,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "COMUNIDAD DE USUARIOS DE CRISTELOS",
-            "Localidad": "*DISEMINADO* CRISTELOS",
+            "Gestor": "COMUNIDAD DE USUARIOS DE AGUAS DE MOSTEIRO-TOMIÑO",
+            "Localidad": "*DISEMINADO* MOSTEIRO (O)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 21759,
-            "denominacion": "REDE DISTRIBUCIÓN CRISTELOS - ZA CRISTELOS - TOMIÑO"
+            "idRed": 21752,
+            "denominacion": "REDE DISTRIBUCIÓN MOSTEIRO - ZA MOSTEIRO - TOMIÑO"
         },
         "geometry": {
             "type": "Point",
@@ -19442,12 +20036,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "COMUNIDAD DE USUARIOS DE AGUAS DE MOSTEIRO-TOMIÑO",
-            "Localidad": "*DISEMINADO* MOSTEIRO (O)",
+            "Gestor": "COMUNIDAD DE USUARIOS DE CRISTELOS",
+            "Localidad": "*DISEMINADO* CRISTELOS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 21752,
-            "denominacion": "REDE DISTRIBUCIÓN MOSTEIRO - ZA MOSTEIRO - TOMIÑO"
+            "idRed": 21759,
+            "denominacion": "REDE DISTRIBUCIÓN CRISTELOS - ZA CRISTELOS - TOMIÑO"
         },
         "geometry": {
             "type": "Point",
@@ -20018,6 +20612,24 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "AYTO. DE MIERES_33037_ASTURIAS",
+            "Localidad": "CASIL.LINA (LA)",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 21943,
+            "denominacion": "ESPINES 3(MIERES)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "COMUNIDAD DE USUARIOS DE SAMUELLE",
             "Localidad": "*DISEMINADO* CASAL",
             "Calidad del agua": "Agua apta para el consumo",
@@ -20042,24 +20654,6 @@
             "Comentario": "-",
             "idRed": 21923,
             "denominacion": "RED SAMUELLE - ZA SAMUELLE - TOMIÑO"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE MIERES_33037_ASTURIAS",
-            "Localidad": "CASIL.LINA (LA)",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 21943,
-            "denominacion": "ESPINES 3(MIERES)"
         },
         "geometry": {
             "type": "Point",
@@ -20685,11 +21279,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE AVILÉS S.L",
-            "Localidad": "RETUMÉS (EL)",
+            "Localidad": "REFURAO (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 22326,
-            "denominacion": "RED TETUÁN - LLEDA"
+            "idRed": 22328,
+            "denominacion": "RED PIEDRAMENUDA"
         },
         "geometry": {
             "type": "Point",
@@ -20703,11 +21297,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "AGUAS DE AVILÉS S.L",
-            "Localidad": "REFURAO (EL)",
+            "Localidad": "RETUMÉS (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 22328,
-            "denominacion": "RED PIEDRAMENUDA"
+            "idRed": 22326,
+            "denominacion": "RED TETUÁN - LLEDA"
         },
         "geometry": {
             "type": "Point",
@@ -20990,12 +21584,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GRUP CASSA",
-            "Localidad": "*DISEMINADO* SANT FELIU DE CODINES",
+            "Gestor": "FCC AQUALIA",
+            "Localidad": "BOLAO (EL)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 22802,
-            "denominacion": "XARXA CAID FLAQUER - SABRUGUES (SANT FELIU DE CODINES)"
+            "idRed": 22806,
+            "denominacion": "RED-LOS CARBAYOS-AQN-CASTRILLON-PIEDRAS BLANCAS(CADASA)"
         },
         "geometry": {
             "type": "Point",
@@ -21008,12 +21602,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "FCC AQUALIA",
-            "Localidad": "BOLAO (EL)",
+            "Gestor": "GRUP CASSA",
+            "Localidad": "*DISEMINADO* SANT FELIU DE CODINES",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 22806,
-            "denominacion": "RED-LOS CARBAYOS-AQN-CASTRILLON-PIEDRAS BLANCAS(CADASA)"
+            "idRed": 22802,
+            "denominacion": "XARXA CAID FLAQUER - SABRUGUES (SANT FELIU DE CODINES)"
         },
         "geometry": {
             "type": "Point",
@@ -21530,12 +22124,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
-            "Localidad": "ZONA RURAL RAVAL DE BAIX - EIXAMPLE",
+            "Gestor": "AYTO. DE SANT ANIOL DE FINESTRES_17183_GIRONA",
+            "Localidad": "*DISEMINADO* SANT ESTEVE DE LLÉMENA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 23230,
-            "denominacion": "XARXA VALL-LLOBREGA CENTRE"
+            "idRed": 23205,
+            "denominacion": "XARXA DISTRIBUCIÓ SANT ANIOL DE FINESTRES"
         },
         "geometry": {
             "type": "Point",
@@ -21548,12 +22142,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE SANT ANIOL DE FINESTRES_17183_GIRONA",
-            "Localidad": "*DISEMINADO* SANT ESTEVE DE LLÉMENA",
+            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
+            "Localidad": "ZONA RURAL RAVAL DE BAIX - EIXAMPLE",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 23205,
-            "denominacion": "XARXA DISTRIBUCIÓ SANT ANIOL DE FINESTRES"
+            "idRed": 23230,
+            "denominacion": "XARXA VALL-LLOBREGA CENTRE"
         },
         "geometry": {
             "type": "Point",
@@ -21602,24 +22196,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
-            "Localidad": "URBANITZACIÓ MAS D'EN PARES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 23280,
-            "denominacion": "XARXA URBANITZACIÓ MAS D'EN PARÉS FASE I"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "AYTO. DE PONTÓS_17136_GIRONA",
             "Localidad": "*DISEMINADO* PONTÓS",
             "Calidad del agua": "Agua apta para el consumo",
@@ -21644,6 +22220,24 @@
             "Comentario": "-",
             "idRed": 23281,
             "denominacion": "XARXA URBANITZACIÓ MAS D'EN PARÉS FASE II"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "SGAB, SOCIEDAD GENERAL DE AGUAS DE BARCELONA SAU",
+            "Localidad": "URBANITZACIÓ MAS D'EN PARES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 23280,
+            "denominacion": "XARXA URBANITZACIÓ MAS D'EN PARÉS FASE I"
         },
         "geometry": {
             "type": "Point",
@@ -21926,12 +22520,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE AIGUAMÚRCIA_43001_TARRAGONA",
-            "Localidad": "URBANITZACIÓ DE ELS MANANTIALS",
+            "Gestor": "GLOBAL OMNIUM",
+            "Localidad": "*DISEMINADO* ESCALONA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 23602,
-            "denominacion": "XARXA MANANTIALS - AIGUAMÚRCIA"
+            "idRed": 23566,
+            "denominacion": "AYTO PUÉRTOLAS-ESCALONA RED ESCALONA"
         },
         "geometry": {
             "type": "Point",
@@ -21944,12 +22538,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "GLOBAL OMNIUM",
-            "Localidad": "*DISEMINADO* ESCALONA",
+            "Gestor": "AYTO. DE AIGUAMÚRCIA_43001_TARRAGONA",
+            "Localidad": "URBANITZACIÓ DE ELS MANANTIALS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 23566,
-            "denominacion": "AYTO PUÉRTOLAS-ESCALONA RED ESCALONA"
+            "idRed": 23602,
+            "denominacion": "XARXA MANANTIALS - AIGUAMÚRCIA"
         },
         "geometry": {
             "type": "Point",
@@ -22286,6 +22880,60 @@
     {
         "type": "Feature",
         "properties": {
+            "Gestor": "AYTO. DE DAS_17061_GIRONA",
+            "Localidad": "*DISEMINADO* DAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 23853,
+            "denominacion": "XARXA DE DAS-DAS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE DAS_17061_GIRONA",
+            "Localidad": "URBANITZACIÓ TARTERA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 23853,
+            "denominacion": "XARXA DE DAS-DAS"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "CANARAGUA CONCESIONES, S.A.",
+            "Localidad": "MONTAÑA FRÍAS",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 24004,
+            "denominacion": "AC ARONA RED ANCÓN ARONA DEP ANCON NUEVA"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
             "Gestor": "EKUIS: SISTEMA DE INFORMACIÓN DE AGUAS DE CONSUMO DE LA CAPV",
             "Localidad": "ELEIZALDEA",
             "Calidad del agua": "Agua apta para el consumo",
@@ -22376,12 +23024,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "ANTICIMEX 3D SANIDAD AMBIENTAL S.A.U.",
-            "Localidad": "*DISEMINADO* CASAS DE SAN GALINDO",
+            "Gestor": "COMAIGUA",
+            "Localidad": "*DISEMINADO* ALEIXAR (L')",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24356,
-            "denominacion": "RED - CASAS DE SAN GALINDO - GU"
+            "idRed": 24364,
+            "denominacion": "XARXA CASTELLVELL - ALEIXAR"
         },
         "geometry": {
             "type": "Point",
@@ -22394,12 +23042,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "COMAIGUA",
-            "Localidad": "*DISEMINADO* ALEIXAR (L')",
+            "Gestor": "ANTICIMEX 3D SANIDAD AMBIENTAL S.A.U.",
+            "Localidad": "*DISEMINADO* CASAS DE SAN GALINDO",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24364,
-            "denominacion": "XARXA CASTELLVELL - ALEIXAR"
+            "idRed": 24356,
+            "denominacion": "RED - CASAS DE SAN GALINDO - GU"
         },
         "geometry": {
             "type": "Point",
@@ -22448,12 +23096,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE SIETE AGUAS_46229_VALÈNCIA/VALENCIA",
-            "Localidad": "*DISEMINADO* SIETE AGUAS",
+            "Gestor": "AYTO. DE LOS CERRALBOS_45048_TOLEDO",
+            "Localidad": "*DISEMINADO* CERRALBOS (LOS)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24438,
-            "denominacion": "RED DE DISTRIBUCIÓN SIETE AGUAS-3 EL REATILLO"
+            "idRed": 24458,
+            "denominacion": "RED-CERRALBOS(LOS)-TO"
         },
         "geometry": {
             "type": "Point",
@@ -22466,12 +23114,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE LOS CERRALBOS_45048_TOLEDO",
-            "Localidad": "*DISEMINADO* CERRALBOS (LOS)",
+            "Gestor": "AYTO. DE SIETE AGUAS_46229_VALÈNCIA/VALENCIA",
+            "Localidad": "*DISEMINADO* SIETE AGUAS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24458,
-            "denominacion": "RED-CERRALBOS(LOS)-TO"
+            "idRed": 24438,
+            "denominacion": "RED DE DISTRIBUCIÓN SIETE AGUAS-3 EL REATILLO"
         },
         "geometry": {
             "type": "Point",
@@ -22701,11 +23349,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "MANCOMUNIDAD DEL RÍO PUSA",
-            "Localidad": "*DISEMINADO* VILLAREJO DE MONTALBÁN",
+            "Localidad": "*DISEMINADO* SANTA ANA DE PUSA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24606,
-            "denominacion": "RED-VILLAREJO DE MONTALBÁN-TO"
+            "idRed": 24605,
+            "denominacion": "RED-SANTA ANA DE PUSA-TO"
         },
         "geometry": {
             "type": "Point",
@@ -22719,11 +23367,11 @@
         "type": "Feature",
         "properties": {
             "Gestor": "MANCOMUNIDAD DEL RÍO PUSA",
-            "Localidad": "*DISEMINADO* SANTA ANA DE PUSA",
+            "Localidad": "*DISEMINADO* VILLAREJO DE MONTALBÁN",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24605,
-            "denominacion": "RED-SANTA ANA DE PUSA-TO"
+            "idRed": 24606,
+            "denominacion": "RED-VILLAREJO DE MONTALBÁN-TO"
         },
         "geometry": {
             "type": "Point",
@@ -22808,12 +23456,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE LA SERRATELLA_12103_CASTELLÓ/CASTELLÓN",
-            "Localidad": "*DISEMINADO* SERRATELLA (LA)",
+            "Gestor": "AYTO. DE ESLIDA_12057_CASTELLÓ/CASTELLÓN",
+            "Localidad": "*DISEMINADO* ESLIDA",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24669,
-            "denominacion": "RED DE LA SERRATELLA"
+            "idRed": 24667,
+            "denominacion": "RED DE ESLIDA"
         },
         "geometry": {
             "type": "Point",
@@ -22826,12 +23474,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE ESLIDA_12057_CASTELLÓ/CASTELLÓN",
-            "Localidad": "*DISEMINADO* ESLIDA",
+            "Gestor": "AYTO. DE LA SERRATELLA_12103_CASTELLÓ/CASTELLÓN",
+            "Localidad": "*DISEMINADO* SERRATELLA (LA)",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24667,
-            "denominacion": "RED DE ESLIDA"
+            "idRed": 24669,
+            "denominacion": "RED DE LA SERRATELLA"
         },
         "geometry": {
             "type": "Point",
@@ -22934,24 +23582,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE FIGUEROLES_12060_CASTELLÓ/CASTELLÓN",
-            "Localidad": "*DISEMINADO* FIGUEROLES",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 24693,
-            "denominacion": "RED DE FIGUEROLES"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "EMUASA",
             "Localidad": "*DISEMINADO* GUADALUPE DE MACIASCOQUE",
             "Calidad del agua": "Agua apta para el consumo",
@@ -22994,6 +23624,24 @@
             "Comentario": "-",
             "idRed": 24609,
             "denominacion": "EMUASA RED C2-C3 (MURCIA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE FIGUEROLES_12060_CASTELLÓ/CASTELLÓN",
+            "Localidad": "*DISEMINADO* FIGUEROLES",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 24693,
+            "denominacion": "RED DE FIGUEROLES"
         },
         "geometry": {
             "type": "Point",
@@ -23150,12 +23798,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE BENAFIGOS_12025_CASTELLÓ/CASTELLÓN",
-            "Localidad": "*DISEMINADO* BENAFIGOS",
+            "Gestor": "AYTO. DE RUPIT I PRUIT_8901_BARCELONA",
+            "Localidad": "*DISEMINADO* RUPIT",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24762,
-            "denominacion": "RED BENAFIGOS 2 - DISEMINADOS"
+            "idRed": 24729,
+            "denominacion": "XARXA EL PERER (RUPIT I PRUIT)"
         },
         "geometry": {
             "type": "Point",
@@ -23168,12 +23816,12 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE RUPIT I PRUIT_8901_BARCELONA",
-            "Localidad": "*DISEMINADO* RUPIT",
+            "Gestor": "AYTO. DE BENAFIGOS_12025_CASTELLÓ/CASTELLÓN",
+            "Localidad": "*DISEMINADO* BENAFIGOS",
             "Calidad del agua": "Agua apta para el consumo",
             "Comentario": "-",
-            "idRed": 24729,
-            "denominacion": "XARXA EL PERER (RUPIT I PRUIT)"
+            "idRed": 24762,
+            "denominacion": "RED BENAFIGOS 2 - DISEMINADOS"
         },
         "geometry": {
             "type": "Point",
@@ -23366,42 +24014,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AYTO. DE MONTCLAR_8130_BARCELONA",
-            "Localidad": "*DISEMINADO* MONTCLAR",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 24957,
-            "denominacion": "XARXA MONTCLAR-CASSERRES-L'ESPUNYOLA (MONTCLAR)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
-            "Gestor": "AYTO. DE MONTCLAR_8130_BARCELONA",
-            "Localidad": "TORREGASA",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 24957,
-            "denominacion": "XARXA MONTCLAR-CASSERRES-L'ESPUNYOLA (MONTCLAR)"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "GESTIÓN Y TÉCNICAS DEL AGUA S.A. (GESTAGUA)",
             "Localidad": "CIUDAD DE LAS COMUNICACIONES",
             "Calidad del agua": "Agua apta para el consumo",
@@ -23426,6 +24038,42 @@
             "Comentario": "-",
             "idRed": 24932,
             "denominacion": "RED SAN MIGUEL DE SALINAS 3-CIUDAD DE LAS COMUNICACIONES"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE MONTCLAR_8130_BARCELONA",
+            "Localidad": "*DISEMINADO* MONTCLAR",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 24957,
+            "denominacion": "XARXA MONTCLAR-CASSERRES-L'ESPUNYOLA (MONTCLAR)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AYTO. DE MONTCLAR_8130_BARCELONA",
+            "Localidad": "TORREGASA",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 24957,
+            "denominacion": "XARXA MONTCLAR-CASSERRES-L'ESPUNYOLA (MONTCLAR)"
         },
         "geometry": {
             "type": "Point",
@@ -24212,24 +24860,6 @@
     {
         "type": "Feature",
         "properties": {
-            "Gestor": "AGUAS MOLTO SL",
-            "Localidad": "*DISEMINADO* ONTINYENT",
-            "Calidad del agua": "Agua apta para el consumo",
-            "Comentario": "-",
-            "idRed": 25418,
-            "denominacion": "RED DE ONTINYENT 6-LA SOLANA"
-        },
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                0.0,
-                0.0
-            ]
-        }
-    },
-    {
-        "type": "Feature",
-        "properties": {
             "Gestor": "HIDROGEA",
             "Localidad": "*DISEMINADO* BARRACAS (LAS)",
             "Calidad del agua": "Agua apta para el consumo",
@@ -24254,6 +24884,24 @@
             "Comentario": "-",
             "idRed": 25380,
             "denominacion": "RED CABO PALOS (CARTAGENA)"
+        },
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                0.0,
+                0.0
+            ]
+        }
+    },
+    {
+        "type": "Feature",
+        "properties": {
+            "Gestor": "AGUAS MOLTO SL",
+            "Localidad": "*DISEMINADO* ONTINYENT",
+            "Calidad del agua": "Agua apta para el consumo",
+            "Comentario": "-",
+            "idRed": 25418,
+            "denominacion": "RED DE ONTINYENT 6-LA SOLANA"
         },
         "geometry": {
             "type": "Point",
